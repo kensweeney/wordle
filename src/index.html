@@ -1,0 +1,50 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Wordle Solver</title>
+    <link rel="stylesheet" href="styles.css" />
+  </head>
+  <body>
+    <div class="ambient ambient-one"></div>
+    <div class="ambient ambient-two"></div>
+
+    <main class="app-shell">
+      <header class="header">
+        <p class="eyebrow">Desktop helper</p>
+        <h1>Wordle Solver</h1>
+        <p class="instructions">
+          Type letters to fill the current row. Press Enter to submit a guess. Click each
+          filled tile to cycle its state:
+          <strong>Gray</strong> (not in word), <strong>Amber</strong> (wrong spot),
+          <strong>Green</strong> (correct spot).
+        </p>
+      </header>
+
+      <section class="grid-panel">
+        <div id="grid" class="grid" aria-label="Wordle guesses"></div>
+        <div class="controls">
+          <button id="resetButton" type="button">Reset Grid</button>
+          <label class="hard-mode-toggle" for="hardModeToggle">
+            <input id="hardModeToggle" type="checkbox" />
+            Hard mode
+          </label>
+          <p id="status" class="status">Enter your first guess.</p>
+        </div>
+        <div id="keyboard" class="keyboard" aria-label="On screen keyboard"></div>
+      </section>
+
+      <section class="results-panel">
+        <div class="results-header">
+          <h2>Possible Answers</h2>
+          <p id="resultCount">No constraints yet</p>
+        </div>
+        <p class="results-legend">* indicates a word from the official answer list</p>
+        <ol id="suggestions" class="suggestions"></ol>
+      </section>
+    </main>
+
+    <script src="renderer.js"></script>
+  </body>
+</html>

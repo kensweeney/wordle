@@ -1,0 +1,12 @@
+{
+  "name": "wordle-solver-electron",
+  "version": "1.0.0",
+  "description": "Interactive Wordle solver built with Electron",
+  "main": "main.js",
+  "scripts": {
+    "start": "electron ."
+  },
+  "devDependencies": {
+    "electron": "^31.0.2"
+  }
+}
